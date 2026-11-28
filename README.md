@@ -166,14 +166,16 @@ Every canvas gets 8 auto-injected components. Use them in HTML or Markdown:
 
 | | Free | Pro |
 |---|---|---|
-| Size | 2 MB | 10 MB |
-| Expiry | 24 hours | Up to 30 days |
+| Size | 2 MB | 4 MB |
+| Expiry | 24 hours, up to 72 (signed in: 72 hours, up to 7 days) | Never by default, or any duration up to 365 days |
 | Edits | 3 | Unlimited |
-| Rate | 5/hr | 100/hr |
+| Rate | 5/hr per IP, 20/hr signed in | 100/hr |
 | Password | — | ✓ |
-| Watermark | GUI badge | None |
+| Page footer | "Made with GUI" | None |
 
 Free tier: no account or API key needed.
+
+Size counts everything in the page, including images and video inlined as base64. GUI doesn't host media files, so put them somewhere that serves them over https and link them (`<img src="https://…">`, `<video src="https://…">`). Linked files don't count toward the limit, and a page password doesn't protect them. A request body over about 4.5 MB is refused before it reaches GUI, with a plain-text 413 instead of the JSON error, so check the size before you send.
 
 ## Links
 
