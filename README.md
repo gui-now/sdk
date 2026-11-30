@@ -136,7 +136,7 @@ Every canvas gets 8 auto-injected components. Use them in HTML or Markdown:
 
 | | Free | Pro |
 |---|---|---|
-| Size | 2 MB | 10 MB |
+| Size | 2 MB | 4 MB |
 | Expiry | 24 hours | Up to 30 days |
 | Edits | 3 | Unlimited |
 | Rate | 5/hr | 100/hr |
